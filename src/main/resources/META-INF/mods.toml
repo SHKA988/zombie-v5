@@ -1,0 +1,30 @@
+modLoader="javafml"
+loaderVersion="${loader_version_range}"
+license="${mod_license}"
+
+[[mods]]
+modId="${mod_id}"
+version="${mod_version}"
+displayName="${mod_name}"
+description='''Hardcore zombie overhaul for 1.20.1: replaces skeletons, spiders, witches, and creepers with sun-immune zombies split into 4 disguised roles (Normal, Runners, High-Jumping Leapers, Armored Juggernauts with hidden stats and no visual armor), disables phantom and enderman spawning, animals flee from zombies, ladder climbing, line-of-sight stealth and target-forgetting on silence, balanced block breaking, TaCZ gunshot sound investigation, daytime zombie groups, and custom drops.'''
+
+[[dependencies.${mod_id}]]
+    modId="forge"
+    mandatory=true
+    versionRange="${forge_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="minecraft"
+    mandatory=true
+    versionRange="${minecraft_version_range}"
+    ordering="NONE"
+    side="BOTH"
+
+[[dependencies.${mod_id}]]
+    modId="tacz"
+    mandatory=false
+    versionRange="[1.0.0,)"
+    ordering="AFTER"
+    side="BOTH"
